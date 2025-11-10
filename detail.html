@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>节气详情</title>
+  <link rel="stylesheet" href="css/detail.css" />
+</head>
+<body>
+<nav class="navbar">
+  <div class="nav-left">
+    <button class="nav-btn" onclick="window.location.href='index.html'">← 返回首页</button>
+  </div>
+  <div class="nav-right">
+    <div class="nav-title">二十四节气 · 节气详情</div>
+    <button id="music-btn" class="nav-btn music">
+      🎵 音乐
+    </button>
+  </div>
+</nav>
+<audio id="bg-music" src="assets/audio/bg-music.mp3" loop></audio>
+
+
+
+  <main class="content">
+    <section class="left-panel">
+      <div class="image-box">
+        <img id="solar-img" src="" alt="节气图" />
+      </div>
+
+      <div class="info-card">
+        <h2 id="solar-name">节气名称</h2>
+        <p id="solar-desc">加载中...</p>
+      </div>
+    </section>
+
+    <section class="right-panel">
+      <div id="chat-container">
+        <div class="chat-header">节气问答</div>
+        <div class="chat-messages" id="chat-messages"></div>
+        <div class="chat-input">
+          <input id="user-input" type="text" placeholder="向我提问关于这个节气的知识..." />
+          <button id="send-btn">发送</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/detail.js"></script>
+</body>
+</html>
