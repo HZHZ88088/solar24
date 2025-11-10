@@ -6,8 +6,9 @@
   <title>二十四节气轮盘</title>
   <link rel="stylesheet" href="./css/style.css"/>
 </head>
+
 <body>
-  <!-- 顶栏 -->
+  <!-- === 顶部导航栏 === -->
   <div class="navbar">
     <div class="left-controls">
       <button id="music-btn" class="nav-btn">🎵 音乐</button>
@@ -18,14 +19,24 @@
     </div>
   </div>
 
-  <!-- 轮盘容器 -->
-  <div id="wheel-container">
-    <button class="arrow left-arrow" aria-label="上一张">‹</button>
-    <button class="arrow right-arrow" aria-label="下一张">›</button>
-  </div>
+  <!-- === 轮盘主体 === -->
+  <main>
+    <div id="wheel-container">
+      <button class="arrow left-arrow" aria-label="上一张">‹</button>
+      <button class="arrow right-arrow" aria-label="下一张">›</button>
+    </div>
+  </main>
 
+  <!-- === 背景音乐 === -->
   <audio id="bg-music" src="./assets/audio/bg-music.mp3" loop></audio>
+
+  <!-- === 自定义鼠标 === -->
   <div id="cursor"></div>
+
+  <!-- === 页脚 === -->
+  <footer class="footer">
+    <p>© 2025 二十四节气文化科普 · Designed by <strong>23107118HSL</strong></p>
+  </footer>
 
   <script src="./js/main.js"></script>
 </body>

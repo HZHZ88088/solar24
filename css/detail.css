@@ -235,3 +235,22 @@ body::before {
 body, .left-panel, .right-panel, .chat-input button {
   user-select:none;
 }
+/* === 页脚样式（无背景版） === */
+.footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  background: none;        /* ✅ 无背景 */
+  box-shadow: none;        /* ✅ 去阴影 */
+  padding: 5px 0;
+  font-size: 12px;
+  color: #555;
+  z-index: 1000;
+}
+
+.footer strong {
+  color: #8b5e3c;
+  font-weight: 600;
+}

@@ -1,0 +1,25 @@
+{
+  "name": "solar24",
+  "version": "1.0.0",
+  "description": "A web app showcasing the 24 solar terms with AI-powered dialogue using Alibaba DashScope SDK.",
+  "author": "HSL",
+  "license": "MIT",
+
+  "type": "module",
+
+  "scripts": {
+    "dev": "vercel dev",
+    "start": "vercel dev",
+    "build": "echo 'Static build — no need to compile'"
+  },
+
+  "dependencies": {
+    "openai": "^4.0.0", 
+    "node-fetch": "^3.3.2",
+    "dashscope": "^1.16.0" 
+  },
+
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
